@@ -7,7 +7,7 @@ go = "1.27.5"
 goreleaser = "2"
 
 node = "26.15.1"
-pnpm = "12.5.1"
+pnpm = "12.31.0"
 
 [tasks."build:frontend"]
 description = "Build the Lit + UnoCSS frontend into internal/server/web (go:embed target)"
