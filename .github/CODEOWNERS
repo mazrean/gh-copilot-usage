@@ -1,0 +1,35 @@
+# ここに当たるファイルを変える PR は、千雪からは取り込めず、人が GitHub で取り込む。
+# 千雪は、取り込む時に既定の枝のこのファイルを読む（mazrean/my-agents の src/my_agents/github.py）。
+# ワイルドカードや否定の型は読めないので、書くと取り込みが全部止まる。
+/.github/ @mazrean
+
+# 検査の命令（mise。あとから足すと勝つ別名の設定も含める）
+mise.toml @mazrean
+.mise.toml @mazrean
+mise.local.toml @mazrean
+.mise.local.toml @mazrean
+.tool-versions @mazrean
+/.config/ @mazrean
+/mise/ @mazrean
+/.mise/ @mazrean
+/mise-tasks/ @mazrean
+/.mise-tasks/ @mazrean
+
+# lint の中身
+/tools/lint/ @mazrean
+
+# goreleaser check の対象
+/.goreleaser.yaml @mazrean
+/.goreleaser.yml @mazrean
+/goreleaser.yaml @mazrean
+/goreleaser.yml @mazrean
+
+# frontend の build
+/frontend/package.json @mazrean
+/frontend/pnpm-workspace.yaml @mazrean
+/frontend/vite.config.js @mazrean
+/frontend/vite.config.mjs @mazrean
+/frontend/vite.config.ts @mazrean
+.npmrc @mazrean
+.pnpmfile.cjs @mazrean
+.pnpmfile.mjs @mazrean
