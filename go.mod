@@ -6,7 +6,7 @@ require (
 	github.com/a-h/templ v0.3.1118
 	github.com/cli/go-gh/v2 v2.17.1
 	golang.org/x/tools v0.54.0
-	honnef.co/go/tools v0.8.1
+	honnef.co/go/tools v0.8.2
 	modernc.org/sqlite v1.64.0
 )
 
